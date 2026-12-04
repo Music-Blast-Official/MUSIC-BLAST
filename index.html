@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ISAI VIBES 2026 – The Ultimate Tamil Music Festival</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="index.html" class="logo">ISAI<span>VIBES</span></a>
+    <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#artists">Artists</a></li>
+      <li><a href="#details">Event Details</a></li>
+      <li><a href="#trailer">Trailer</a></li>
+      <li><a href="registration.html" class="btn-register">Register</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="home">
+    <div class="beam"></div><div class="beam"></div><div class="beam"></div><div class="beam"></div>
+    <div class="waves" id="waves"></div>
+    <div class="crowd" id="crowd"></div>
+    <div class="hero-content">
+      <h1>ISAI VIBES 2026</h1>
+      <h2>THE ULTIMATE TAMIL MUSIC FESTIVAL</h2>
+      <p class="tagline">Feel the Beat. Live the Vibe.</p>
+      <div class="date">24 DECEMBER 2026</div><br>
+      <a href="registration.html" class="cta">BOOK YOUR TICKETS</a>
+    </div>
+  </header>
+
+  <!-- COUNTDOWN -->
+  <section class="countdown-wrap" id="countdown">
+    <h2 class="section-title">THE COUNTDOWN BEGINS</h2>
+    <div class="countdown" id="countdown-boxes">
+      <div class="time-box"><b id="days">00</b><small>Days</small></div>
+      <div class="time-box"><b id="hours">00</b><small>Hours</small></div>
+      <div class="time-box"><b id="minutes">00</b><small>Minutes</small></div>
+      <div class="time-box"><b id="seconds">00</b><small>Seconds</small></div>
+    </div>
+  </section>
+
+  <!-- ARTISTS (cards are created by script.js) -->
+  <section id="artists">
+    <h2 class="section-title">THE STARS OF ISAI VIBES</h2>
+    <div class="collage" id="collage"></div>
+  </section>
+
+  <!-- EVENT DETAILS (edit these placeholders for your project) -->
+  <section id="details">
+    <h2 class="section-title">EVENT DETAILS</h2>
+    <div class="info-grid">
+      <div class="info"><div class="ico">📅</div><h3>Date</h3><p>24 December 2026<br>Thursday</p></div>
+      <div class="info"><div class="ico">⏰</div><h3>Time</h3><p>Gates open 4:00 PM<br>Show starts 6:00 PM</p></div>
+      <div class="info"><div class="ico">📍</div><h3>Venue</h3><p>Open Air Arena,<br>Chennai, Tamil Nadu</p></div>
+      <div class="info"><div class="ico">🎟️</div><h3>Tickets</h3><p>Silver ₹999 · Gold ₹1999 · VIP ₹3999</p></div>
+    </div>
+  </section>
+
+  <!-- TRAILER: video is handled directly by HTML -->
+  <section id="trailer">
+    <h2 class="section-title">OFFICIAL TRAILER</h2>
+    <div class="trailer">
+      <video controls preload="metadata" playsinline style="display:block;width:100%;height:100%;object-fit:contain;background:#000;">
+        <source src="videos/trailer.mp4" type="video/mp4">
+        Your browser does not support HTML video.
+      </video>
+    </div>
+  </section>
+
+  <footer>© 2026 ISAI VIBES · Feel the Beat. Live the Vibe. · College project</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
