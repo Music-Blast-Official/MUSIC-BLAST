@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register – ISAI VIBES 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html" class="logo">ISAI<span>VIBES</span></a>
+
+    <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="artists.html">Artists</a></li>
+      <li><a href="details.html">Event Details</a></li>
+      <li><a href="index.html#trailer">Trailer</a></li>
+      <li><a href="registration.html" class="btn-register">Register</a></li>
+    </ul>
+  </nav>
+
+  <main class="reg-page">
+    <h1 class="section-title">BOOK YOUR TICKETS</h1>
+
+    <div class="form-card">
+      <form id="reg-form" novalidate>
+
+        <label for="name">Full name</label>
+        <input type="text" id="name" placeholder="Your name">
+        <div class="error" id="err-name"></div>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com">
+        <div class="error" id="err-email"></div>
+
+        <label for="phone">Phone number</label>
+        <input type="tel" id="phone" placeholder="10-digit mobile number">
+        <div class="error" id="err-phone"></div>
+
+        <label for="type">Ticket type</label>
+        <select id="type">
+          <option value="999">Silver – ₹999</option>
+          <option value="1999">Gold – ₹1999</option>
+          <option value="3999">VIP – ₹3999</option>
+        </select>
+
+        <label for="qty">Number of tickets (1–10)</label>
+        <input type="number" id="qty" value="1" min="1" max="10">
+        <div class="error" id="err-qty"></div>
+
+        <div class="total">
+          Total: ₹<span id="total">999</span>
+        </div>
+
+        <button type="submit" class="cta">CONFIRM BOOKING</button>
+      </form>
+
+      <div class="ticket hidden" id="ticket">
+        <h2>YOU'RE IN! 🎉</h2>
+        <p id="ticket-msg"></p>
+        <div class="id" id="ticket-id"></div>
+        <p>Show this booking ID at the gate on 24 December 2026.</p>
+        <br>
+        <a href="index.html" class="cta">BACK TO HOME</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>© 2026 ISAI VIBES · College project</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

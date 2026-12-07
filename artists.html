@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Artists – ISAI VIBES 2026</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="index.html" class="logo">ISAI<span>VIBES</span></a>
+    <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+    <ul id="menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="artists.html" class="active">Artists</a></li>
+      <li><a href="details.html">Event Details</a></li>
+      <li><a href="index.html#trailer">Trailer</a></li>
+      <li><a href="registration.html" class="btn-register">Register</a></li>
+    </ul>
+  </nav>
+
+  <!-- ARTISTS -->
+  <main class="page-main">
+    <section id="artists">
+      <h1 class="section-title">THE STARS OF ISAI VIBES</h1>
+      <p class="section-subtitle">Tap any artist card to view their details &amp; play their famous song</p>
+      <div class="collage" id="collage"></div>
+    </section>
+  </main>
+
+  <!-- ARTIST DETAIL + SONG MODAL -->
+  <div class="artist-modal hidden" id="artist-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-card" id="modal-card">
+      <button class="modal-close" id="modal-close" aria-label="Close artist details">&times;</button>
+
+      <div class="modal-header">
+        <div class="modal-photo" id="modal-photo"></div>
+        <div class="modal-title-wrap">
+          <span class="modal-badge" id="modal-genre"></span>
+          <h2 id="modal-name"></h2>
+          <p class="modal-role" id="modal-role"></p>
+          <p class="modal-slot" id="modal-slot"></p>
+        </div>
+      </div>
+
+      <p class="modal-bio" id="modal-bio"></p>
+
+      <div class="modal-player">
+        <button class="play-btn" id="modal-play-btn" aria-label="Play or pause song">
+          <span id="play-icon">&#9646;&#9646;</span>
+        </button>
+        <div class="player-info">
+          <div class="song-title" id="modal-song-title"></div>
+          <div class="song-sub" id="modal-song-sub"></div>
+        </div>
+        <div class="eq-bars" id="modal-eq">
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+      </div>
+
+      <div class="modal-nav">
+        <button class="modal-nav-btn" id="modal-prev">&larr; Previous Artist</button>
+        <button class="modal-nav-btn" id="modal-next">Next Artist &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>© 2026 ISAI VIBES · Feel the Beat. Live the Vibe. · College project</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
